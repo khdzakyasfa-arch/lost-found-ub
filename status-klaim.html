@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Status Klaim • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="index.html">← Kembali ke Beranda</a></p><small class="ey">SISTEM VERIFIKASI KEPEMILIKAN
+            RESMI</small>
+        <h1>Status Klaim Barang Saya</h1>
+        <p class="sm">Pantau status peninjauan berkas bukti kepemilikan Anda yang diverifikasi langsung oleh petugas
+            keamanan.</p>
+        <div class="tabs"><button class="chip on" data-f="all">Semua Klaim 3</button><button class="chip"
+                data-f="wait">Menunggu 1</button><button class="chip" data-f="ok">Disetujui 1</button><button
+                class="chip" data-f="no">Ditolak 1</button></div>
+        <div class="stack">
+            <div class="card cl" data-s="wait">
+                <div class="ph" style="background-image:url(img/dompet.jpg)"></div>
+                <div><span class="badge b-wait">⏳ Menunggu Verifikasi</span> <small>#KLM-2025-0104</small>
+                    <h3>Dompet Kulit Cokelat Eiger & KTM Mahasiswa</h3>
+                    <p class="sm">Pos Keamanan Gedung F FILKOM UB • Regu Bravo</p>
+                    <div class="pr">
+                        <div class="d"><b>✔</b>Klaim Diajukan</div>
+                        <div class="n"><b>2</b>Peninjauan Bukti</div>
+                        <div class=""><b>3</b>Persetujuan & QR</div>
+                        <div class=""><b>4</b>Pengambilan di Pos</div>
+                    </div>dompet<div class="row"><a class="btn btn-o" href="notifikasi.html">Lihat Notifikasi</a></div>
+                </div>
+            </div>
+            <div class="card cl" data-s="ok">
+                <div class="ph"><span class="em2">🔑</span></div>
+                <div><span class="badge b-ok">✔ Disetujui</span> <small>#KLM-2025-0089</small>
+                    <h3>Tumbler Corkcicle Canteen 16oz Biru Tua</h3>
+                    <p class="sm">PIN Rahasia UB-8924 • Batas ambil 31 Okt 2025</p>
+                    <div class="pr">
+                        <div class="d"><b>✔</b>Klaim Diajukan</div>
+                        <div class="d"><b>✔</b>Disetujui Satpam</div>
+                        <div class="d"><b>✔</b>Kode QR Terbit</div>
+                        <div class="n"><b>4</b>Siap Diambil</div>
+                    </div>
+                    <div class="row"><a class="btn btn-p" href="jadwal.html">Atur Pengambilan Sekarang</a></div>
+                </div>
+            </div>
+            <div class="card cl" data-s="no">
+                <div class="ph" style="background-image:url(img/kunci.jpg)"></div>
+                <div><span class="badge b-no">✖ Ditolak</span> <small>#KLM-2025-0072</small>
+                    <h3>Kunci Motor Honda Beat & Flashdisk</h3>
+                    <p class="sm">Ditolak oleh Pos Samantha Krida • Foto STNK tidak sesuai</p>
+                    <div class="pr">
+                        <div class="d"><b>✔</b>Klaim Diajukan</div>
+                        <div class="n"><b>2</b>Bukti Ditolak</div>
+                        <div class=""><b>3</b>QR Dibatalkan</div>
+                        <div class=""><b>4</b>Ditutup</div>
+                    </div>
+                    <div class="row"><a class="btn btn-o" href="klaim.html">Ajukan Ulang dengan Bukti Baru</a><a
+                            class="btn btn-o" href="cari.html">Cari Barang Lain</a></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

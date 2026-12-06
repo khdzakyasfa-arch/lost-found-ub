@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ubah Laporan • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="laporan-saya.html">← Kembali ke Laporan Saya</a></p>
+        <form class="card fm" data-next="laporan-saya.html" novalidate>
+            <h1>Ubah Laporan Kehilangan #LF-UB-2025-0842</h1>
+            <div class="field"><label>Nama / jenis barang *</label><input name="nama" type="text"
+                    value="Dompet Kulit Eiger Cokelat & KTM Mahasiswa" required>
+                <div class="em">Mohon lengkapi nama / jenis barang dengan benar.</div>
+            </div>
+            <div class="field"><label>Kategori barang *</label><select name="kat" required>
+                    <option value="">Pilih...</option>
+                    <option>Dompet & Kartu Identitas</option>
+                    <option>Elektronik & Gadget</option>
+                    <option>Kunci & Aksesoris</option>
+                    <option>Botol Minum / Tumbler</option>
+                    <option>Buku & Dokumen</option>
+                    <option>Pakaian & Jaket</option>
+                </select>
+                <div class="em">Mohon lengkapi kategori barang dengan benar.</div>
+            </div>
+            <div class="field"><label>Ciri-ciri khusus *</label><textarea name="ciri" rows="3"
+                    required>Dompet lipat cokelat gelap merek Eiger, goresan kecil di sudut kanan bawah.</textarea>
+                <div class="em">Mohon lengkapi ciri-ciri khusus dengan benar.</div>
+            </div>
+            <div class="field"><label>Lokasi terakhir *</label><input name="lok" type="text"
+                    value="Gazebo Depan Gedung F FILKOM UB" required>
+                <div class="em">Mohon lengkapi lokasi terakhir dengan benar.</div>
+            </div>
+            <div class="row between"><a class="btn btn-o" href="laporan-saya.html">Batal dan Kembali</a><button
+                    class="btn btn-p">Simpan Perubahan Laporan</button></div>
+        </form>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

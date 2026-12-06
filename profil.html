@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Profil • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="index.html">← Kembali ke Beranda</a></p><small class="ey">AKUN SIVITAS AKADEMIKA</small>
+        <h1>Profil Pengguna & Pengaturan Akun</h1>
+        <div class="card row"><span class="av" style="width:64px;height:64px;font-size:28px">R</span>
+            <div>
+                <h3 data-user="lengkap">Rani Maharani Putri</h3>
+                <p class="sm">NIM <span data-user="nim">225150201111014</span> • S1 Teknik Informatika • FILKOM UB •
+                    Status: SIAKAD Aktif</p>
+            </div>
+        </div><br>
+        <form class="card fm" data-next="profil.html" novalidate>
+            <div class="field"><label>Email Mahasiswa UB *</label><input name="em" type="email"
+                    value="ranimaharani@student.ub.ac.id" required>
+                <div class="em">Mohon lengkapi email mahasiswa ub dengan benar.</div>
+            </div>
+            <div class="field"><label>Nomor WhatsApp / Telepon aktif *</label><input name="wa" type="tel"
+                    value="+62 812-3456-7890" required>
+                <div class="em">Mohon lengkapi nomor whatsapp / telepon aktif dengan benar.</div>
+            </div>
+            <div class="row between"><a class="btn btn-o" href="laporan-saya.html">Batal dan Kembali</a><button
+                    class="btn btn-p">Simpan Perubahan</button></div>
+        </form>
+        <div class="row"><a class="btn btn-o" href="laporan-saya.html">Laporan Saya (4)</a><a class="btn btn-o"
+                href="status-klaim.html">Status Klaim (3)</a><a class="btn btn-o" href="bantuan.html">Pusat Bantuan &
+                FAQ</a></div>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

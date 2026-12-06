@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Notifikasi • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="index.html">← Kembali ke Beranda</a></p>
+        <div class="row between">
+            <div><small class="ey">PUSAT NOTIFIKASI KAMPUS</small>
+                <h1>Notifikasi Aktivitas</h1>
+                <p class="sm">Pantau pembaruan status pelaporan, kesesuaian sistem cerdas, dan persetujuan klaim barang
+                    Anda.</p>
+            </div><button class="btn btn-o" data-done="Semua notifikasi ditandai sudah dibaca">Tandai Semua Sudah
+                Dibaca</button>
+        </div>
+        <div class="tabs"><button class="chip on" data-f="all">Semua 5</button><button class="chip"
+                data-f="match">Kecocokan Barang 2</button><button class="chip" data-f="klaim">Status Klaim 1</button>
+        </div>
+        <h3>Hari Ini</h3>
+        <div class="stack">
+            <div class="card nt m" data-s="match"><span class="badge b-found">KECOCOKAN BARU 95%</span>
+                <h3>Ditemukan barang mirip dengan Dompet Kulit Eiger & KTM Anda di Gazebo FILKOM UB oleh Satpam.</h3>
+                <p class="sm">15 menit yang lalu • Pos Satpam FILKOM UB</p>
+                <div class="row"><a class="btn btn-p" href="detail.html?id=LF-8821">Bandingkan Sekarang</a></div>
+            </div>
+            <div class="card nt k" data-s="klaim"><span class="badge b-ok">KLAIM DISETUJUI</span>
+                <h3>Klaim Anda untuk Tumbler Corkcicle Biru Tua telah disetujui oleh Pos Satpam FILKOM.</h3>
+                <p class="sm">1 jam yang lalu • Kode verifikasi: UB-7821-OK</p>
+                <div class="row"><a class="btn btn-s" href="jadwal.html">Lihat Detail Pengambilan</a></div>
+            </div>
+        </div>
+        <h3>Riwayat Sebelumnya</h3>
+        <div class="stack">
+            <div class="card nt k" data-s="klaim"><span class="badge b-ok">KLAIM DITOLAK</span>
+                <h3>Klaim untuk Kunci Motor Beat di Gedung Samantha Krida belum dapat disetujui.</h3>
+                <p class="sm">2 hari yang lalu • Ciri tidak sesuai bukti foto penemu</p>
+                <div class="row"><a class="btn btn-o" href="klaim.html">Ajukan Sanggahan</a></div>
+            </div>
+            <div class="card nt m" data-s="match"><span class="badge b-found">TERVERIFIKASI</span>
+                <h3>Laporan Kehilangan #LF-UB-2025-0842 telah disinkronkan ke 15 Pos Keamanan Fakultas UB.</h3>
+                <p class="sm">Kemarin, 14:20 WIB</p>
+                <div class="row"><a class="btn btn-o" href="laporan-saya.html">Rincian Laporan</a></div>
+            </div>
+        </div>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

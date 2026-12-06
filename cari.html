@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cari Barang • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <div class="row between">
+            <div><small class="ey">DIREKTORI RESMI KAMPUS</small>
+                <h1>Cari Barang Hilang & Temuan</h1>
+                <p class="sm">Telusuri katalog barang yang ditemukan civitas UB atau laporkan jika barang Anda belum
+                    terdaftar.</p>
+            </div><span class="chp">✔ 142 Barang Terklaim • Bulan Oktober 2025</span>
+        </div>
+        <form id="sf" class="search"><span>🔍</span><input id="q"
+                placeholder="Ketik nama barang, ciri, atau lokasi (cth. KTM FILKOM, Kunci Vario, Tumbler Stanley)..."><button
+                class="btn btn-p">Cari Barang</button></form>
+        <div class="banner">
+            <div><b>🔎 Kehilangan Barang di Area FILKOM atau Samantha Krida?</b><br><small>Sistem otomatis mendeteksi 3
+                    temuan baru hari ini yang cocok dengan laporan civitas.</small></div><a class="btn btn-s"
+                href="notifikasi.html">Periksa Kecocokan</a>
+        </div>
+        <div class="lay">
+            <aside class="card fl"><b>Filter Pencarian</b>
+                <p class="sm">Kategori Barang</p><button class="cat on" data-c="all" data-n="1">Semua
+                    Kategori</button><button class="cat" data-c="do" data-n="1">Dompet & Kartu Identitas</button><button
+                    class="cat" data-c="el" data-n="1">Elektronik & Gadget</button><button class="cat" data-c="ku"
+                    data-n="1">Kunci & Aksesoris</button><button class="cat" data-c="bo" data-n="1">Botol Minum /
+                    Tumbler</button><button class="cat" data-c="bu" data-n="1">Buku & Dokumen</button><button
+                    class="cat" data-c="pa" data-n="1">Pakaian & Jaket</button>
+                <p class="sm">Status Verifikasi</p><select id="st">
+                    <option value="">Semua Status</option>
+                    <option value="ok">Disetujui Satpam</option>
+                    <option value="wait">Menunggu Verifikasi</option>
+                    <option value="hand">Menunggu Penyerahan</option>
+                </select>
+            </aside>
+            <div>
+                <div class="row between"><b>Menampilkan <span id="cnt">6</span> barang temuan di sekitar
+                        Brawijaya</b><small>Urutkan: Terbaru Ditemukan</small></div>
+                <div class="grid" id="list"></div>
+            </div>
+        </div>
+        <div class="banner" style="background:#fff">
+            <div><b>Barang Anda Belum Terdaftar di Katalog?</b><br><small>Buat laporan kehilangan sekarang agar sistem
+                    langsung mencocokkan jika ada barang serupa diserahkan.</small></div><a class="btn btn-p"
+                href="lapor-hilang.html">Buat Laporan Kehilangan</a>
+        </div>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Laporan Saya • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <div class="row between">
+            <div>
+                <h1>Manajemen Laporan Saya</h1>
+                <p class="sm">Pantau pelacakan, status klaim dari pos satpam, dan kelola laporan aktif Anda. Sesi aktif:
+                    <span data-user="lengkap">Rani Maharani Putri</span> (NIM <span
+                        data-user="nim">225150201111014</span>)</p>
+            </div><a class="btn btn-p" href="lapor-hilang.html">＋ Buat Laporan Baru</a>
+        </div>
+        <div class="grid3">
+            <div class="card stat"><small>TOTAL LAPORAN TERDATA</small><br><b>4</b> Laporan Diajukan<p class="sm">3
+                    Hilang & 1 Temuan</p>
+            </div>
+            <div class="card stat a"><small>SEDANG DIPROSES / MENUNGGU</small><br><b>2</b> Barang Butuh Perhatian<p
+                    class="sm">1 Potensi kecocokan di Pos FILKOM</p>
+            </div>
+            <div class="card stat"><small>SELESAI / DITUTUP</small><br><b>2</b> Kasus Dituntaskan<p class="sm">Tersimpan
+                    di arsip digital UB</p>
+            </div>
+        </div>
+        <div class="tabs"><button class="chip on" data-f="all">Semua Laporan (3)</button><button class="chip"
+                data-f="wait">Aktif</button><button class="chip" data-f="ok">Selesai</button></div>
+        <div class="stack">
+            <div class="card cl" data-s="wait">
+                <div class="ph" style="background-image:url(img/dompet.jpg)"></div>
+                <div><span class="badge b-wait">Aktif</span> <small>ID #LF-UB-2025-0842 • Dilaporkan 24 Okt 2025</small>
+                    <h3>Dompet Kulit Eiger Cokelat & KTM Mahasiswa</h3>
+                    <p class="sm">Gazebo Gedung F FILKOM UB • Ditemukan 1 temuan mirip di Pos Satpam FILKOM (kecocokan
+                        95%)</p>
+                    <div class="row"><a class="btn btn-s" href="status-klaim.html">Lihat Status Klaim</a><a
+                            class="btn btn-o" href="ubah-laporan.html">Ubah Data</a><button class="btn btn-o"
+                            data-m="tutup">Tutup Laporan</button></div>
+                </div>
+            </div>
+            <div class="card cl" data-s="wait">
+                <div class="ph"><span class="em2">🥤</span></div>
+                <div><span class="badge b-wait">Aktif</span> <small>ID #TM-UB-2025-0319 • Dilaporkan 24 Okt 2025</small>
+                    <h3>Tumbler Corkcicle Canteen 16oz Biru Tua</h3>
+                    <p class="sm">Selasar Gedung F FILKOM UB • Disimpan mandiri oleh pelapor</p>
+                    <div class="row"><a class="btn btn-o" href="ubah-laporan.html">Ubah Data</a></div>
+                </div>
+            </div>
+            <div class="card cl" data-s="ok">
+                <div class="ph" style="background-image:url(img/jas.jpg)"></div>
+                <div><span class="badge b-ok">Selesai</span> <small>ID #LF-UB-2025-0711 • 14 Okt 2025</small>
+                    <h3>Jas Almamater UB Ukuran L</h3>
+                    <p class="sm">Diserahkan 18 Oktober 2025 di Pos Rektorat</p>
+                    <div class="row"><a class="btn btn-o" href="selesai.html">Lihat Bukti Tanda Terima</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="modal" id="tutup">
+            <div class="box">
+                <h3>Tutup Laporan Kehilangan Ini?</h3>
+                <p class="sm">Laporan akan diarsipkan dan tidak lagi tampil di pencarian publik maupun radar pencocokan
+                    sistem.</p>
+                <div class="row"><button class="btn btn-o" data-x>Batal</button><button class="btn btn-p"
+                        data-done="Laporan ditutup dan diarsipkan">Ya, Tutup Laporan</button></div>
+            </div>
+        </div>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

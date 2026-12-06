@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Jadwal Pengambilan • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="status-klaim.html">← Kembali ke Status Klaim</a></p>
+        <form class="card fm" data-next="selesai.html" novalidate><small class="ey">KLAIM DISETUJUI • ID
+                #KLM-2025-0089</small>
+            <h1>Atur Jadwal Pengambilan Barang</h1>
+            <p class="sm">Batas akhir ambil: 31 Oktober 2025 (7 hari tersisa) • PIN UB-8924</p>
+            <div class="field"><label>Tempat penyerahan fisik *</label><select name="pos" required>
+                    <option value="">Pilih...</option>
+                    <option>Pos Keamanan Gedung F FILKOM UB</option>
+                    <option>Pos Satpam Pusat Rektorat UB</option>
+                </select>
+                <div class="em">Mohon lengkapi tempat penyerahan fisik dengan benar.</div>
+            </div>
+            <div class="field"><label>Hari & tanggal kedatangan *</label><input name="tgl" type="date" value=""
+                    required>
+                <div class="em">Mohon lengkapi hari & tanggal kedatangan dengan benar.</div>
+            </div>
+            <div class="field"><label>Slot waktu kedatangan *</label><select name="slot" required>
+                    <option value="">Pilih...</option>
+                    <option>Pagi: 08.00 - 10.00 WIB</option>
+                    <option>Siang: 10.30 - 12.30 WIB</option>
+                    <option>Sore: 13.30 - 15.30 WIB</option>
+                    <option>Sore: 16.00 - 18.00 WIB</option>
+                </select>
+                <div class="em">Mohon lengkapi slot waktu kedatangan dengan benar.</div>
+            </div>
+            <div class="field"><label>Catatan untuk petugas keamanan (opsional)</label><textarea name="cat"
+                    rows="3"></textarea>
+                <div class="em">Mohon lengkapi catatan untuk petugas keamanan (opsional) dengan benar.</div>
+            </div>
+            <div class="pill">Wajib dibawa: KTM asli / SIAKAD aktif, serta tiket klaim elektronik dan kode PIN.</div>
+            <div class="row between"><a class="btn btn-o" href="status-klaim.html">Batal dan Kembali</a><button
+                    class="btn btn-p">Konfirmasi Jadwal Pengambilan</button></div>
+        </form>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

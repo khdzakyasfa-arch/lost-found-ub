@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Klaim Barang • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="detail.html">← Kembali ke Detail Barang</a></p>
+        <form class="card fm" data-next="status-klaim.html" novalidate>
+            <h1>Formulir Klaim Kepemilikan Barang</h1>
+            <p class="sm">Buktikan kepemilikan Anda dengan ciri khusus yang tidak dipublikasikan ke umum.</p>
+            <div class="field"><label>Ciri khusus yang hanya diketahui pemilik *</label><textarea name="ciri" rows="3"
+                    required></textarea>
+                <div class="em">Mohon lengkapi ciri khusus yang hanya diketahui pemilik dengan benar.</div>
+            </div>
+            <div class="field"><label>Unggah bukti kepemilikan tambahan (opsional)</label><input name="bukti"
+                    type="file" accept="image/*">
+                <div class="em">Mohon lengkapi unggah bukti kepemilikan tambahan (opsional) dengan benar.</div>
+            </div>
+            <div class="field"><label>Pilihan pos satpam pengambilan *</label><select name="pos" required>
+                    <option value="">Pilih...</option>
+                    <option>Pos Keamanan Gedung F FILKOM UB</option>
+                    <option>Pos Satpam Utama Kantor Pusat Rektorat UB</option>
+                </select>
+                <div class="em">Mohon lengkapi pilihan pos satpam pengambilan dengan benar.</div>
+            </div>
+            <div class="field"><label class="chk"><input type="checkbox" required> Saya menyatakan barang ini adalah
+                    milik sah saya dan memahami klaim palsu dapat dikenakan sanksi</label>
+                <div class="em">Wajib disetujui.</div>
+            </div>
+            <div class="row between"><a class="btn btn-o" href="detail.html">Batal dan Kembali</a><button
+                    class="btn btn-p">Kirim Formulir Klaim</button></div>
+        </form>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

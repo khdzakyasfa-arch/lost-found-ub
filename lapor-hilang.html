@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lapor Kehilangan • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <p><a href="index.html">← Kembali ke Beranda</a></p>
+        <form class="card fm" data-next="sukses.html" novalidate>
+            <div class="s4"><span class="on">1. Barang</span><span class="on">2. Ciri & Foto</span><span class="on">3.
+                    Lokasi & Waktu</span><span class="on">4. Tinjau & Kirim</span></div>
+            <h1>Lapor Barang Hilang</h1>
+            <p class="sm">Isi data barang yang hilang dengan detail agar sistem dan pos satpam dapat membantu pencocokan
+                dengan cepat.</p>
+            <h3 class="sec"><i>1</i>Data Barang</h3>
+            <div class="field"><label>Nama / Jenis Barang *</label><input name="nama" type="text" value="" required>
+                <div class="em">Mohon lengkapi nama / jenis barang dengan benar.</div>
+            </div>
+            <div class="field"><label>Kategori Barang *</label><select name="kat" required>
+                    <option value="">Pilih...</option>
+                    <option>Dompet & Kartu Identitas</option>
+                    <option>Elektronik & Gadget</option>
+                    <option>Kunci & Aksesoris</option>
+                    <option>Botol Minum / Tumbler</option>
+                    <option>Buku & Dokumen</option>
+                    <option>Pakaian & Jaket</option>
+                </select>
+                <div class="em">Mohon lengkapi kategori barang dengan benar.</div>
+            </div>
+            <h3 class="sec"><i>2</i>Ciri-ciri & Dokumentasi Foto</h3>
+            <div class="field"><label>Deskripsi ciri-ciri khas barang *</label><textarea name="ciri" rows="3"
+                    required></textarea>
+                <div class="em">Mohon lengkapi deskripsi ciri-ciri khas barang dengan benar.</div>
+            </div>
+            <div class="field"><label>Foto barang (opsional)</label><input name="foto" type="file" accept="image/*">
+                <div class="em">Mohon lengkapi foto barang (opsional) dengan benar.</div>
+            </div>
+            <h3 class="sec"><i>3</i>Lokasi & Perkiraan Waktu Hilang</h3>
+            <div class="field"><label>Lokasi terakhir terlihat di kampus *</label><input name="lok" type="text" value=""
+                    required>
+                <div class="em">Mohon lengkapi lokasi terakhir terlihat di kampus dengan benar.</div>
+            </div>
+            <div class="grid2">
+                <div class="field"><label>Tanggal hilang *</label><input name="tgl" type="date" value="" required>
+                    <div class="em">Mohon lengkapi tanggal hilang dengan benar.</div>
+                </div>
+                <div class="field"><label>Perkiraan jam hilang *</label><input name="jam" type="time" value="" required>
+                    <div class="em">Mohon lengkapi perkiraan jam hilang dengan benar.</div>
+                </div>
+            </div>
+            <h3 class="sec"><i>4</i>Tinjau & Konfirmasi Data</h3>
+            <div class="field"><label class="chk"><input type="checkbox" required> Saya menyatakan data yang dilaporkan
+                    adalah benar dan dapat diverifikasi petugas keamanan kampus UB</label>
+                <div class="em">Wajib disetujui.</div>
+            </div>
+            <div class="row between"><a class="btn btn-o" href="index.html">Batal dan Kembali</a><button
+                    class="btn btn-p">Kirim Laporan Kehilangan</button></div>
+        </form>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Beranda • Lost & Found UB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spin"></div>
+        <p>Memuat data inventaris pos satpam...</p><small>Menghubungkan ke 12 pos pengamanan kampus Universitas
+            Brawijaya</small>
+    </div>
+    <header id="hdr"></header>
+    <main class="wrap">
+        <section class="hero2">
+            <div><span class="chp">📍 Kampus Brawijaya Malang • Sistem Terpadu</span>
+                <h1>Halo, <span data-user="nama">Rani</span>!<br><span class="o">Kehilangan</span> atau <span
+                        class="t">menemukan</span> sesuatu?</h1>
+                <p>Bantu sesama Brawijaya menemukan kembali barang berharga mereka dengan cepat, aman, dan terverifikasi
+                    oleh petugas pos keamanan kampus.</p>
+                <form action="cari.html" class="search"><span>🔍</span><input name="q"
+                        placeholder="Cari nama barang, fakultas, atau lokasi (cth. Tumbler FILKOM, KTM, Kunci motor)..."><button
+                        class="btn btn-p">Cari ›</button></form>
+                <div class="row"><a class="btn btn-p btn-lg" href="lapor-hilang.html">⚠ Lapor Kehilangan</a><a
+                        class="btn btn-m btn-lg" href="lapor-temuan.html">📦 Lapor Temuan</a></div>
+                <div class="grid2"><a class="card mini" href="status-klaim.html"><i>📋</i><span><b>Status Klaim</b>
+                            <span class="badge b-wait">1 Berjalan</span><br><small>● Menunggu Verifikasi Pos
+                                Satpam</small></span></a><a class="card mini"
+                        href="laporan-saya.html"><i>🗂</i><span><b>Laporan Saya</b> <span class="badge b-found">2
+                                Aktif</span><br><small>1 Ditemukan, 1 Dicari</small></span></a></div>
+            </div>
+            <div class="card art">
+                <div class="row between"><span class="bd2">🛡 BRAWIJAYA CARE</span><span class="bd2 t">12 Pos
+                        Terbuka</span></div>
+                <div class="orb">
+                    <div>🔍</div>
+                </div>
+                <h3>Amanah & Terintegrasi</h3>
+                <p class="sm">Setiap laporan terhubung langsung dengan satpam fakultas dan biro ketertiban pusat UB.</p>
+                <div class="pill">✔ 324 barang berhasil dikembalikan ke pemiliknya bulan ini!</div>
+            </div>
+        </section>
+        <div class="row between">
+            <div>
+                <h2 class="ttl">Temuan Terbaru di Kampus</h2>
+                <p class="sm">Barang-barang yang baru saja diserahkan ke pos keamanan atau dilaporkan rekan mahasiswa.
+                </p>
+            </div><a href="cari.html">Lihat Semua (48) →</a>
+        </div>
+        <div class="tabs"><button class="chip cat on" data-c="all">Semua Kategori</button><button class="chip cat"
+                data-c="el">Elektronik & Gadget</button><button class="chip cat" data-c="do">Dompet & Kartu /
+                KTM</button><button class="chip cat" data-c="ku">Kunci & Aksesoris</button><button class="chip cat"
+                data-c="bu">Buku & Catatan</button></div>
+        <div class="grid" id="list" data-limit="4"></div>
+        <section class="card proc">
+            <div class="row between">
+                <div><small class="ey">PROSEDUR RESMI KAMPUS</small>
+                    <h2>Bagaimana Alur Penemuan & Pengembalian Bekerja?</h2>
+                </div><span class="bd2 t">🛡 100% Aman & Tercatat</span>
+            </div>
+            <div class="grid3">
+                <div class="stp"><span class="num">1</span>
+                    <h3>Laporkan Barang</h3>
+                    <p class="sm">Tulis detail ciri-ciri fisik barang, perkiraan waktu kejadian, dan lokasi terakhir di
+                        area kampus UB.</p>
+                </div>
+                <div class="stp"><span class="num n2">2</span>
+                    <h3>Verifikasi di Pos Satpam</h3>
+                    <p class="sm">Titipkan barang temuan atau lakukan pencocokan klaim di pos satpam fakultas / gedung
+                        rektorat.</p>
+                </div>
+                <div class="stp"><span class="num n3">3</span>
+                    <h3>Temu & Serah Terima Aman</h3>
+                    <p class="sm">Klaim divalidasi dengan tanda bukti digital dan identitas fisik, disaksikan petugas
+                        keamanan kampus.</p>
+                </div>
+            </div>
+            <div class="help row between"><span>⚠ Butuh bantuan mendesak untuk barang berharga khusus (KTM, Laptop,
+                    Kunci Kendaraan)?</span><a href="bantuan.html">Hubungi Call Center Pos Pusat Satpam 📞</a></div>
+        </section>
+    </main>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
